@@ -2,34 +2,58 @@
   "activity": "Scheduled source check: 4/4 ESPN feeds responding. No verified live sportsbook odds connected.",
   "available_bankroll": 27.6,
   "equity": 32.6,
-  "generated_at": "2026-11-29T20:38:27.320753+00:00",
+  "generated_at": "2026-11-30T08:36:10.529671+00:00",
   "health": 80,
   "losses": 3,
   "market_prices_verified": false,
   "odds_budget": {
-    "local_attempts": 62,
+    "local_attempts": 63,
     "month": "2026-11",
     "monthly_soft_cap": 350,
     "reserve_credits": 150
   },
   "odds_provider_probe": {
     "bet365_present": false,
-    "bookmaker_count": 9,
+    "bookmaker_count": 8,
     "credits_last": 1,
-    "credits_remaining": 438,
-    "credits_used": 62,
-    "event_count": 14,
+    "credits_remaining": 437,
+    "credits_used": 63,
+    "event_count": 11,
     "http_status": 200,
     "market_research": [
       {
-        "american_odds": 165,
-        "break_even_probability": 0.37736,
-        "event_id": "7410d74e93358cbc8124db3fb9af2e53",
-        "market_implied_ev": 0.01215,
-        "peer_book_count": 8,
-        "peer_no_vig_probability": 0.38194,
-        "selection": "Orlando Magic",
-        "sportsbook": "betrivers",
+        "american_odds": 530,
+        "break_even_probability": 0.15873,
+        "event_id": "8d7d3f1801bfae92801ef12a01683623",
+        "market_implied_ev": 0.0109,
+        "peer_book_count": 7,
+        "peer_no_vig_probability": 0.16046,
+        "selection": "Milwaukee Bucks",
+        "sportsbook": "fanduel",
+        "status": "research_only",
+        "warning": "Market-consensus discrepancy, not independently validated positive EV."
+      },
+      {
+        "american_odds": -106,
+        "break_even_probability": 0.51456,
+        "event_id": "9a5909940102f54ed4492ad19236373b",
+        "market_implied_ev": 0.00453,
+        "peer_book_count": 3,
+        "peer_no_vig_probability": 0.51689,
+        "selection": "Philadelphia 76ers",
+        "sportsbook": "fanduel",
+        "status": "research_only",
+        "warning": "Market-consensus discrepancy, not independently validated positive EV."
+      },
+      {
+        "american_odds": 525,
+        "break_even_probability": 0.16,
+        "event_id": "8d7d3f1801bfae92801ef12a01683623",
+        "market_implied_ev": 0.00288,
+        "peer_book_count": 7,
+        "peer_no_vig_probability": 0.16046,
+        "selection": "Milwaukee Bucks",
+        "sportsbook": "betmgm",
         "status": "research_only",
         "warning": "Market-consensus discrepancy, not independently validated positive EV."
       }
@@ -37,7 +61,7 @@
     "note": "Feed connectivity only; no market prices stored or validated",
     "ok": true,
     "prices_verified": false,
-    "research_opportunity_count": 1
+    "research_opportunity_count": 3
   },
   "open_tickets": [
     {
