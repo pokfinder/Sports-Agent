@@ -2,12 +2,12 @@
   "activity": "Scheduled source check: 4/4 ESPN feeds responding. No verified live sportsbook odds connected.",
   "available_bankroll": 27.6,
   "equity": 32.6,
-  "generated_at": "2026-12-04T07:59:45.164689+00:00",
+  "generated_at": "2026-12-04T20:56:47.877441+00:00",
   "health": 80,
   "losses": 3,
   "market_prices_verified": false,
   "odds_budget": {
-    "local_attempts": 4,
+    "local_attempts": 5,
     "month": "2026-12",
     "monthly_soft_cap": 350,
     "reserve_credits": 150
@@ -16,28 +16,15 @@
     "bet365_present": false,
     "bookmaker_count": 9,
     "credits_last": 1,
-    "credits_remaining": 496,
-    "credits_used": 4,
+    "credits_remaining": 495,
+    "credits_used": 5,
     "event_count": 4,
     "http_status": 200,
-    "market_research": [
-      {
-        "american_odds": 180,
-        "break_even_probability": 0.35714,
-        "event_id": "c831f17ecf92e2899770e70dd077daad",
-        "market_implied_ev": 0.00326,
-        "peer_book_count": 4,
-        "peer_no_vig_probability": 0.35831,
-        "selection": "Memphis Grizzlies",
-        "sportsbook": "bovada",
-        "status": "research_only",
-        "warning": "Market-consensus discrepancy, not independently validated positive EV."
-      }
-    ],
+    "market_research": [],
     "note": "Feed connectivity only; no market prices stored or validated",
     "ok": true,
     "prices_verified": false,
-    "research_opportunity_count": 1
+    "research_opportunity_count": 0
   },
   "open_tickets": [
     {
@@ -59,7 +46,7 @@
       "ok": true
     },
     "nba": {
-      "event_count": 3,
+      "event_count": 2,
       "http_status": 200,
       "ok": true
     },
@@ -69,7 +56,7 @@
       "ok": true
     },
     "nhl": {
-      "event_count": 12,
+      "event_count": 4,
       "http_status": 200,
       "ok": true
     }
