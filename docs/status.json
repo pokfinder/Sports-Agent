@@ -2,12 +2,12 @@
   "activity": "Scheduled source check: 4/4 ESPN feeds responding. No verified live sportsbook odds connected.",
   "available_bankroll": 27.6,
   "equity": 32.6,
-  "generated_at": "2026-12-04T20:56:47.877441+00:00",
+  "generated_at": "2026-12-05T07:57:10.185974+00:00",
   "health": 80,
   "losses": 3,
   "market_prices_verified": false,
   "odds_budget": {
-    "local_attempts": 5,
+    "local_attempts": 6,
     "month": "2026-12",
     "monthly_soft_cap": 350,
     "reserve_credits": 150
@@ -16,15 +16,64 @@
     "bet365_present": false,
     "bookmaker_count": 9,
     "credits_last": 1,
-    "credits_remaining": 495,
-    "credits_used": 5,
-    "event_count": 4,
+    "credits_remaining": 494,
+    "credits_used": 6,
+    "event_count": 9,
     "http_status": 200,
-    "market_research": [],
+    "market_research": [
+      {
+        "american_odds": 475,
+        "break_even_probability": 0.17391,
+        "event_id": "882987ed4060bb57d0b0e2304d93d5fd",
+        "market_implied_ev": 0.08465,
+        "peer_book_count": 4,
+        "peer_no_vig_probability": 0.18863,
+        "selection": "Washington Wizards",
+        "sportsbook": "betmgm",
+        "status": "research_only",
+        "warning": "Market-consensus discrepancy, not independently validated positive EV."
+      },
+      {
+        "american_odds": 460,
+        "break_even_probability": 0.17857,
+        "event_id": "882987ed4060bb57d0b0e2304d93d5fd",
+        "market_implied_ev": 0.05635,
+        "peer_book_count": 4,
+        "peer_no_vig_probability": 0.18863,
+        "selection": "Washington Wizards",
+        "sportsbook": "bovada",
+        "status": "research_only",
+        "warning": "Market-consensus discrepancy, not independently validated positive EV."
+      },
+      {
+        "american_odds": 330,
+        "break_even_probability": 0.23256,
+        "event_id": "028e5ee425462599c489905e1781f155",
+        "market_implied_ev": 0.02461,
+        "peer_book_count": 4,
+        "peer_no_vig_probability": 0.23828,
+        "selection": "Phoenix Suns",
+        "sportsbook": "bovada",
+        "status": "research_only",
+        "warning": "Market-consensus discrepancy, not independently validated positive EV."
+      },
+      {
+        "american_odds": 130,
+        "break_even_probability": 0.43478,
+        "event_id": "a0f9e8fe2bf16915a30b5f5033b2a519",
+        "market_implied_ev": 0.02082,
+        "peer_book_count": 4,
+        "peer_no_vig_probability": 0.44383,
+        "selection": "Orlando Magic",
+        "sportsbook": "bovada",
+        "status": "research_only",
+        "warning": "Market-consensus discrepancy, not independently validated positive EV."
+      }
+    ],
     "note": "Feed connectivity only; no market prices stored or validated",
     "ok": true,
     "prices_verified": false,
-    "research_opportunity_count": 0
+    "research_opportunity_count": 4
   },
   "open_tickets": [
     {
