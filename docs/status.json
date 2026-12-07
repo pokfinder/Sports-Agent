@@ -2,12 +2,12 @@
   "activity": "Scheduled source check: 4/4 ESPN feeds responding. No verified live sportsbook odds connected.",
   "available_bankroll": 27.6,
   "equity": 32.6,
-  "generated_at": "2026-12-06T20:38:56.578652+00:00",
+  "generated_at": "2026-12-07T08:26:39.767204+00:00",
   "health": 80,
   "losses": 3,
   "market_prices_verified": false,
   "odds_budget": {
-    "local_attempts": 9,
+    "local_attempts": 10,
     "month": "2026-12",
     "monthly_soft_cap": 350,
     "reserve_credits": 150
@@ -16,44 +16,32 @@
     "bet365_present": false,
     "bookmaker_count": 9,
     "credits_last": 1,
-    "credits_remaining": 491,
-    "credits_used": 9,
-    "event_count": 9,
+    "credits_remaining": 490,
+    "credits_used": 10,
+    "event_count": 6,
     "http_status": 200,
     "market_research": [
       {
-        "american_odds": 675,
-        "break_even_probability": 0.12903,
-        "event_id": "c7bd9abc529347daa96b4268f0fa8c77",
-        "market_implied_ev": 0.05518,
-        "peer_book_count": 8,
-        "peer_no_vig_probability": 0.13615,
-        "selection": "Sacramento Kings",
-        "sportsbook": "betmgm",
+        "american_odds": 107,
+        "break_even_probability": 0.48309,
+        "event_id": "940d19d7badf9ce2d7ed05d9a8554024",
+        "market_implied_ev": 0.00844,
+        "peer_book_count": 7,
+        "peer_no_vig_probability": 0.48717,
+        "selection": "Miami Heat",
+        "sportsbook": "lowvig",
         "status": "research_only",
         "warning": "Market-consensus discrepancy, not independently validated positive EV."
       },
       {
-        "american_odds": 255,
-        "break_even_probability": 0.28169,
+        "american_odds": 270,
+        "break_even_probability": 0.27027,
         "event_id": "c3b57d1696c9a70238a581ec77f73205",
-        "market_implied_ev": 0.01202,
-        "peer_book_count": 4,
-        "peer_no_vig_probability": 0.28508,
+        "market_implied_ev": 0.00399,
+        "peer_book_count": 7,
+        "peer_no_vig_probability": 0.27135,
         "selection": "Memphis Grizzlies",
         "sportsbook": "bovada",
-        "status": "research_only",
-        "warning": "Market-consensus discrepancy, not independently validated positive EV."
-      },
-      {
-        "american_odds": 263,
-        "break_even_probability": 0.27548,
-        "event_id": "2f5dbee524f4b57f556d1f8f755f9fb5",
-        "market_implied_ev": 6e-05,
-        "peer_book_count": 8,
-        "peer_no_vig_probability": 0.2755,
-        "selection": "Los Angeles Clippers",
-        "sportsbook": "lowvig",
         "status": "research_only",
         "warning": "Market-consensus discrepancy, not independently validated positive EV."
       }
@@ -61,7 +49,7 @@
     "note": "Feed connectivity only; no market prices stored or validated",
     "ok": true,
     "prices_verified": false,
-    "research_opportunity_count": 3
+    "research_opportunity_count": 2
   },
   "open_tickets": [
     {
