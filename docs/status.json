@@ -2,12 +2,12 @@
   "activity": "Scheduled source check: 4/4 ESPN feeds responding. No verified live sportsbook odds connected.",
   "available_bankroll": 27.6,
   "equity": 32.6,
-  "generated_at": "2026-12-07T08:26:39.767204+00:00",
+  "generated_at": "2026-12-08T02:12:41.506191+00:00",
   "health": 80,
   "losses": 3,
   "market_prices_verified": false,
   "odds_budget": {
-    "local_attempts": 10,
+    "local_attempts": 11,
     "month": "2026-12",
     "monthly_soft_cap": 350,
     "reserve_credits": 150
@@ -16,32 +16,68 @@
     "bet365_present": false,
     "bookmaker_count": 9,
     "credits_last": 1,
-    "credits_remaining": 490,
-    "credits_used": 10,
+    "credits_remaining": 489,
+    "credits_used": 11,
     "event_count": 6,
     "http_status": 200,
     "market_research": [
       {
-        "american_odds": 107,
-        "break_even_probability": 0.48309,
-        "event_id": "940d19d7badf9ce2d7ed05d9a8554024",
-        "market_implied_ev": 0.00844,
-        "peer_book_count": 7,
-        "peer_no_vig_probability": 0.48717,
-        "selection": "Miami Heat",
-        "sportsbook": "lowvig",
+        "american_odds": 525,
+        "break_even_probability": 0.16,
+        "event_id": "59ebce97464775b69a51777d9647b2e8",
+        "market_implied_ev": 0.2348,
+        "peer_book_count": 5,
+        "peer_no_vig_probability": 0.19757,
+        "selection": "Charlotte Hornets",
+        "sportsbook": "mybookieag",
         "status": "research_only",
         "warning": "Market-consensus discrepancy, not independently validated positive EV."
       },
       {
-        "american_odds": 270,
-        "break_even_probability": 0.27027,
-        "event_id": "c3b57d1696c9a70238a581ec77f73205",
-        "market_implied_ev": 0.00399,
-        "peer_book_count": 7,
-        "peer_no_vig_probability": 0.27135,
-        "selection": "Memphis Grizzlies",
-        "sportsbook": "bovada",
+        "american_odds": 450,
+        "break_even_probability": 0.18182,
+        "event_id": "59ebce97464775b69a51777d9647b2e8",
+        "market_implied_ev": 0.08663,
+        "peer_book_count": 5,
+        "peer_no_vig_probability": 0.19757,
+        "selection": "Charlotte Hornets",
+        "sportsbook": "betmgm",
+        "status": "research_only",
+        "warning": "Market-consensus discrepancy, not independently validated positive EV."
+      },
+      {
+        "american_odds": 215,
+        "break_even_probability": 0.31746,
+        "event_id": "a7a7abf6dcc5b365e26e34e4205f08db",
+        "market_implied_ev": 0.01795,
+        "peer_book_count": 5,
+        "peer_no_vig_probability": 0.32316,
+        "selection": "New Orleans Pelicans",
+        "sportsbook": "draftkings",
+        "status": "research_only",
+        "warning": "Market-consensus discrepancy, not independently validated positive EV."
+      },
+      {
+        "american_odds": -222,
+        "break_even_probability": 0.68944,
+        "event_id": "a7a7abf6dcc5b365e26e34e4205f08db",
+        "market_implied_ev": 0.00734,
+        "peer_book_count": 5,
+        "peer_no_vig_probability": 0.6945,
+        "selection": "Golden State Warriors",
+        "sportsbook": "mybookieag",
+        "status": "research_only",
+        "warning": "Market-consensus discrepancy, not independently validated positive EV."
+      },
+      {
+        "american_odds": 210,
+        "break_even_probability": 0.32258,
+        "event_id": "a7a7abf6dcc5b365e26e34e4205f08db",
+        "market_implied_ev": 0.0018,
+        "peer_book_count": 5,
+        "peer_no_vig_probability": 0.32316,
+        "selection": "New Orleans Pelicans",
+        "sportsbook": "fanduel",
         "status": "research_only",
         "warning": "Market-consensus discrepancy, not independently validated positive EV."
       }
@@ -49,7 +85,7 @@
     "note": "Feed connectivity only; no market prices stored or validated",
     "ok": true,
     "prices_verified": false,
-    "research_opportunity_count": 2
+    "research_opportunity_count": 6
   },
   "open_tickets": [
     {
@@ -71,7 +107,7 @@
       "ok": true
     },
     "nba": {
-      "event_count": 7,
+      "event_count": 4,
       "http_status": 200,
       "ok": true
     },
@@ -81,7 +117,7 @@
       "ok": true
     },
     "nhl": {
-      "event_count": 6,
+      "event_count": 4,
       "http_status": 200,
       "ok": true
     }
