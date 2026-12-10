@@ -2,12 +2,12 @@
   "activity": "Scheduled source check: 4/4 ESPN feeds responding. No verified live sportsbook odds connected.",
   "available_bankroll": 27.6,
   "equity": 32.6,
-  "generated_at": "2026-12-10T03:14:37.267115+00:00",
+  "generated_at": "2026-12-10T22:57:44.509806+00:00",
   "health": 80,
   "losses": 3,
   "market_prices_verified": false,
   "odds_budget": {
-    "local_attempts": 14,
+    "local_attempts": 15,
     "month": "2026-12",
     "monthly_soft_cap": 350,
     "reserve_credits": 150
@@ -16,68 +16,56 @@
     "bet365_present": false,
     "bookmaker_count": 9,
     "credits_last": 1,
-    "credits_remaining": 486,
-    "credits_used": 14,
+    "credits_remaining": 485,
+    "credits_used": 15,
     "event_count": 14,
     "http_status": 200,
     "market_research": [
       {
-        "american_odds": 295,
-        "break_even_probability": 0.25316,
-        "event_id": "08522dc3db2b639b91f104d6bfb17fc4",
-        "market_implied_ev": 0.02991,
+        "american_odds": -104,
+        "break_even_probability": 0.5098,
+        "event_id": "8f37fc98874409376b3906a21cdd96fe",
+        "market_implied_ev": 0.01287,
         "peer_book_count": 8,
-        "peer_no_vig_probability": 0.26074,
-        "selection": "Chicago Bulls",
+        "peer_no_vig_probability": 0.51636,
+        "selection": "Miami Heat",
+        "sportsbook": "mybookieag",
+        "status": "research_only",
+        "warning": "Market-consensus discrepancy, not independently validated positive EV."
+      },
+      {
+        "american_odds": 105,
+        "break_even_probability": 0.4878,
+        "event_id": "8f37fc98874409376b3906a21cdd96fe",
+        "market_implied_ev": 0.00689,
+        "peer_book_count": 8,
+        "peer_no_vig_probability": 0.49117,
+        "selection": "Cleveland Cavaliers",
         "sportsbook": "bovada",
         "status": "research_only",
         "warning": "Market-consensus discrepancy, not independently validated positive EV."
       },
       {
-        "american_odds": 146,
-        "break_even_probability": 0.4065,
-        "event_id": "88c22bc043ecfdd25c812ef826078964",
-        "market_implied_ev": 0.01574,
-        "peer_book_count": 8,
-        "peer_no_vig_probability": 0.4129,
-        "selection": "Phoenix Suns",
-        "sportsbook": "betus",
-        "status": "research_only",
-        "warning": "Market-consensus discrepancy, not independently validated positive EV."
-      },
-      {
-        "american_odds": 145,
-        "break_even_probability": 0.40816,
-        "event_id": "88c22bc043ecfdd25c812ef826078964",
-        "market_implied_ev": 0.01161,
-        "peer_book_count": 8,
-        "peer_no_vig_probability": 0.4129,
-        "selection": "Phoenix Suns",
-        "sportsbook": "bovada",
-        "status": "research_only",
-        "warning": "Market-consensus discrepancy, not independently validated positive EV."
-      },
-      {
-        "american_odds": 345,
-        "break_even_probability": 0.22472,
-        "event_id": "ab300cf206757206cdec046fb0c4c002",
-        "market_implied_ev": 0.01136,
-        "peer_book_count": 7,
-        "peer_no_vig_probability": 0.22727,
-        "selection": "Sacramento Kings",
-        "sportsbook": "betus",
-        "status": "research_only",
-        "warning": "Market-consensus discrepancy, not independently validated positive EV."
-      },
-      {
-        "american_odds": 175,
-        "break_even_probability": 0.36364,
+        "american_odds": 160,
+        "break_even_probability": 0.38462,
         "event_id": "9cfc9baa9752f981c0113b26b79b944b",
-        "market_implied_ev": 0.00384,
+        "market_implied_ev": 0.00411,
         "peer_book_count": 8,
-        "peer_no_vig_probability": 0.36503,
+        "peer_no_vig_probability": 0.38619,
         "selection": "Charlotte Hornets",
-        "sportsbook": "bovada",
+        "sportsbook": "betrivers",
+        "status": "research_only",
+        "warning": "Market-consensus discrepancy, not independently validated positive EV."
+      },
+      {
+        "american_odds": 296,
+        "break_even_probability": 0.25253,
+        "event_id": "08522dc3db2b639b91f104d6bfb17fc4",
+        "market_implied_ev": 0.00112,
+        "peer_book_count": 8,
+        "peer_no_vig_probability": 0.25281,
+        "selection": "Chicago Bulls",
+        "sportsbook": "mybookieag",
         "status": "research_only",
         "warning": "Market-consensus discrepancy, not independently validated positive EV."
       }
@@ -85,7 +73,7 @@
     "note": "Feed connectivity only; no market prices stored or validated",
     "ok": true,
     "prices_verified": false,
-    "research_opportunity_count": 6
+    "research_opportunity_count": 4
   },
   "open_tickets": [
     {
@@ -117,7 +105,7 @@
       "ok": true
     },
     "nhl": {
-      "event_count": 3,
+      "event_count": 11,
       "http_status": 200,
       "ok": true
     }
