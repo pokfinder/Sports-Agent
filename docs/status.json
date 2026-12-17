@@ -2,12 +2,12 @@
   "activity": "Scheduled source check: 4/4 ESPN feeds responding. No verified live sportsbook odds connected.",
   "available_bankroll": 27.6,
   "equity": 32.6,
-  "generated_at": "2026-12-16T21:10:16.617451+00:00",
+  "generated_at": "2026-12-17T06:00:24.163780+00:00",
   "health": 80,
   "losses": 3,
   "market_prices_verified": false,
   "odds_budget": {
-    "local_attempts": 23,
+    "local_attempts": 24,
     "month": "2026-12",
     "monthly_soft_cap": 350,
     "reserve_credits": 150
@@ -16,76 +16,15 @@
     "bet365_present": false,
     "bookmaker_count": 9,
     "credits_last": 1,
-    "credits_remaining": 477,
-    "credits_used": 23,
-    "event_count": 13,
+    "credits_remaining": 476,
+    "credits_used": 24,
+    "event_count": 3,
     "http_status": 200,
-    "market_research": [
-      {
-        "american_odds": 625,
-        "break_even_probability": 0.13793,
-        "event_id": "17d31bfbbb6873458ab165e698b20714",
-        "market_implied_ev": 0.18019,
-        "peer_book_count": 8,
-        "peer_no_vig_probability": 0.16279,
-        "selection": "Sacramento Kings",
-        "sportsbook": "betmgm",
-        "status": "research_only",
-        "warning": "Market-consensus discrepancy, not independently validated positive EV."
-      },
-      {
-        "american_odds": 525,
-        "break_even_probability": 0.16,
-        "event_id": "17d31bfbbb6873458ab165e698b20714",
-        "market_implied_ev": 0.01741,
-        "peer_book_count": 8,
-        "peer_no_vig_probability": 0.16279,
-        "selection": "Sacramento Kings",
-        "sportsbook": "betrivers",
-        "status": "research_only",
-        "warning": "Market-consensus discrepancy, not independently validated positive EV."
-      },
-      {
-        "american_odds": 675,
-        "break_even_probability": 0.12903,
-        "event_id": "7e166451c3b8a399a026860b1dd00ab6",
-        "market_implied_ev": 0.01489,
-        "peer_book_count": 8,
-        "peer_no_vig_probability": 0.13095,
-        "selection": "Milwaukee Bucks",
-        "sportsbook": "betmgm",
-        "status": "research_only",
-        "warning": "Market-consensus discrepancy, not independently validated positive EV."
-      },
-      {
-        "american_odds": 185,
-        "break_even_probability": 0.35088,
-        "event_id": "2d35573021ca035b35bd0414818bedd9",
-        "market_implied_ev": 0.00825,
-        "peer_book_count": 7,
-        "peer_no_vig_probability": 0.35377,
-        "selection": "Phoenix Suns",
-        "sportsbook": "betrivers",
-        "status": "research_only",
-        "warning": "Market-consensus discrepancy, not independently validated positive EV."
-      },
-      {
-        "american_odds": 430,
-        "break_even_probability": 0.18868,
-        "event_id": "049474ab261099ef149b8dd94d7668fa",
-        "market_implied_ev": 0.00105,
-        "peer_book_count": 8,
-        "peer_no_vig_probability": 0.18888,
-        "selection": "Washington Wizards",
-        "sportsbook": "fanduel",
-        "status": "research_only",
-        "warning": "Market-consensus discrepancy, not independently validated positive EV."
-      }
-    ],
+    "market_research": [],
     "note": "Feed connectivity only; no market prices stored or validated",
     "ok": true,
     "prices_verified": false,
-    "research_opportunity_count": 6
+    "research_opportunity_count": 0
   },
   "open_tickets": [
     {
