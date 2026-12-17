@@ -2,12 +2,12 @@
   "activity": "Scheduled source check: 4/4 ESPN feeds responding. No verified live sportsbook odds connected.",
   "available_bankroll": 27.6,
   "equity": 32.6,
-  "generated_at": "2026-12-17T06:00:24.163780+00:00",
+  "generated_at": "2026-12-17T13:19:13.962298+00:00",
   "health": 80,
   "losses": 3,
   "market_prices_verified": false,
   "odds_budget": {
-    "local_attempts": 24,
+    "local_attempts": 25,
     "month": "2026-12",
     "monthly_soft_cap": 350,
     "reserve_credits": 150
@@ -16,15 +16,40 @@
     "bet365_present": false,
     "bookmaker_count": 9,
     "credits_last": 1,
-    "credits_remaining": 476,
-    "credits_used": 24,
+    "credits_remaining": 475,
+    "credits_used": 25,
     "event_count": 3,
     "http_status": 200,
-    "market_research": [],
+    "market_research": [
+      {
+        "american_odds": 260,
+        "break_even_probability": 0.27778,
+        "event_id": "bbac99a30df5c40cf51a325fe9bc2847",
+        "market_implied_ev": 0.03007,
+        "peer_book_count": 8,
+        "peer_no_vig_probability": 0.28613,
+        "selection": "Dallas Mavericks",
+        "sportsbook": "fanduel",
+        "status": "research_only",
+        "warning": "Market-consensus discrepancy, not independently validated positive EV."
+      },
+      {
+        "american_odds": 250,
+        "break_even_probability": 0.28571,
+        "event_id": "bbac99a30df5c40cf51a325fe9bc2847",
+        "market_implied_ev": 0.00145,
+        "peer_book_count": 8,
+        "peer_no_vig_probability": 0.28613,
+        "selection": "Dallas Mavericks",
+        "sportsbook": "betrivers",
+        "status": "research_only",
+        "warning": "Market-consensus discrepancy, not independently validated positive EV."
+      }
+    ],
     "note": "Feed connectivity only; no market prices stored or validated",
     "ok": true,
     "prices_verified": false,
-    "research_opportunity_count": 0
+    "research_opportunity_count": 2
   },
   "open_tickets": [
     {
