@@ -2,12 +2,12 @@
   "activity": "Scheduled source check: 4/4 ESPN feeds responding. No verified live sportsbook odds connected.",
   "available_bankroll": 27.6,
   "equity": 32.6,
-  "generated_at": "2026-12-19T05:23:04.093985+00:00",
+  "generated_at": "2026-12-19T12:24:20.558040+00:00",
   "health": 80,
   "losses": 3,
   "market_prices_verified": false,
   "odds_budget": {
-    "local_attempts": 30,
+    "local_attempts": 31,
     "month": "2026-12",
     "monthly_soft_cap": 350,
     "reserve_credits": 150
@@ -16,20 +16,20 @@
     "bet365_present": false,
     "bookmaker_count": 8,
     "credits_last": 1,
-    "credits_remaining": 470,
-    "credits_used": 30,
+    "credits_remaining": 469,
+    "credits_used": 31,
     "event_count": 4,
     "http_status": 200,
     "market_research": [
       {
-        "american_odds": 166,
-        "break_even_probability": 0.37594,
+        "american_odds": 165,
+        "break_even_probability": 0.37736,
         "event_id": "eb144fd68b70fe42e639abfb73c195cd",
-        "market_implied_ev": 0.00054,
+        "market_implied_ev": 0.00165,
         "peer_book_count": 7,
-        "peer_no_vig_probability": 0.37614,
+        "peer_no_vig_probability": 0.37798,
         "selection": "Orlando Magic",
-        "sportsbook": "fanduel",
+        "sportsbook": "bovada",
         "status": "research_only",
         "warning": "Market-consensus discrepancy, not independently validated positive EV."
       }
