@@ -2,12 +2,12 @@
   "activity": "Scheduled source check: 4/4 ESPN feeds responding. No verified live sportsbook odds connected.",
   "available_bankroll": 27.6,
   "equity": 32.6,
-  "generated_at": "2026-12-19T21:26:04.607716+00:00",
+  "generated_at": "2026-12-20T05:12:50.273331+00:00",
   "health": 80,
   "losses": 3,
   "market_prices_verified": false,
   "odds_budget": {
-    "local_attempts": 32,
+    "local_attempts": 33,
     "month": "2026-12",
     "monthly_soft_cap": 350,
     "reserve_credits": 150
@@ -16,20 +16,68 @@
     "bet365_present": false,
     "bookmaker_count": 9,
     "credits_last": 1,
-    "credits_remaining": 468,
-    "credits_used": 32,
-    "event_count": 4,
+    "credits_remaining": 467,
+    "credits_used": 33,
+    "event_count": 10,
     "http_status": 200,
     "market_research": [
       {
-        "american_odds": 215,
-        "break_even_probability": 0.31746,
-        "event_id": "eda6e3b9d9b1bbf5672382761b9196bf",
-        "market_implied_ev": 0.01623,
+        "american_odds": 550,
+        "break_even_probability": 0.15385,
+        "event_id": "4d243c3c96b31d13fc381239e6cec042",
+        "market_implied_ev": 0.08936,
         "peer_book_count": 8,
-        "peer_no_vig_probability": 0.32261,
-        "selection": "Chicago Bulls",
+        "peer_no_vig_probability": 0.16759,
+        "selection": "Sacramento Kings",
+        "sportsbook": "betmgm",
+        "status": "research_only",
+        "warning": "Market-consensus discrepancy, not independently validated positive EV."
+      },
+      {
+        "american_odds": 255,
+        "break_even_probability": 0.28169,
+        "event_id": "b6dbc24afd9de9febdc6ca54794f18b1",
+        "market_implied_ev": 0.06477,
+        "peer_book_count": 8,
+        "peer_no_vig_probability": 0.29994,
+        "selection": "Toronto Raptors",
+        "sportsbook": "betrivers",
+        "status": "research_only",
+        "warning": "Market-consensus discrepancy, not independently validated positive EV."
+      },
+      {
+        "american_odds": 265,
+        "break_even_probability": 0.27397,
+        "event_id": "63710a92da97008a76f8505525594146",
+        "market_implied_ev": 0.05625,
+        "peer_book_count": 8,
+        "peer_no_vig_probability": 0.28938,
+        "selection": "Utah Jazz",
         "sportsbook": "fanduel",
+        "status": "research_only",
+        "warning": "Market-consensus discrepancy, not independently validated positive EV."
+      },
+      {
+        "american_odds": 370,
+        "break_even_probability": 0.21277,
+        "event_id": "7368856be3f6d4491e4926d982f05ff8",
+        "market_implied_ev": 0.03617,
+        "peer_book_count": 8,
+        "peer_no_vig_probability": 0.22046,
+        "selection": "New Orleans Pelicans",
+        "sportsbook": "fanduel",
+        "status": "research_only",
+        "warning": "Market-consensus discrepancy, not independently validated positive EV."
+      },
+      {
+        "american_odds": 250,
+        "break_even_probability": 0.28571,
+        "event_id": "63710a92da97008a76f8505525594146",
+        "market_implied_ev": 0.01285,
+        "peer_book_count": 8,
+        "peer_no_vig_probability": 0.28938,
+        "selection": "Utah Jazz",
+        "sportsbook": "betrivers",
         "status": "research_only",
         "warning": "Market-consensus discrepancy, not independently validated positive EV."
       }
@@ -37,7 +85,7 @@
     "note": "Feed connectivity only; no market prices stored or validated",
     "ok": true,
     "prices_verified": false,
-    "research_opportunity_count": 1
+    "research_opportunity_count": 7
   },
   "open_tickets": [
     {
