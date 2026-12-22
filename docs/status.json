@@ -2,12 +2,12 @@
   "activity": "Scheduled source check: 4/4 ESPN feeds responding. No verified live sportsbook odds connected.",
   "available_bankroll": 27.6,
   "equity": 32.6,
-  "generated_at": "2026-12-22T00:44:13.844022+00:00",
+  "generated_at": "2026-12-22T14:14:00.640981+00:00",
   "health": 80,
   "losses": 3,
   "market_prices_verified": false,
   "odds_budget": {
-    "local_attempts": 38,
+    "local_attempts": 39,
     "month": "2026-12",
     "monthly_soft_cap": 350,
     "reserve_credits": 150
@@ -16,68 +16,20 @@
     "bet365_present": false,
     "bookmaker_count": 9,
     "credits_last": 1,
-    "credits_remaining": 462,
-    "credits_used": 38,
-    "event_count": 10,
+    "credits_remaining": 461,
+    "credits_used": 39,
+    "event_count": 8,
     "http_status": 200,
     "market_research": [
       {
-        "american_odds": 320,
-        "break_even_probability": 0.2381,
-        "event_id": "1e66036661055475504803371bc82ec3",
-        "market_implied_ev": 0.17083,
-        "peer_book_count": 8,
-        "peer_no_vig_probability": 0.27877,
-        "selection": "Chicago Bulls",
+        "american_odds": -148,
+        "break_even_probability": 0.59677,
+        "event_id": "2b7218aa25cf98318a40e6f2469a5c5d",
+        "market_implied_ev": 0.00051,
+        "peer_book_count": 3,
+        "peer_no_vig_probability": 0.59708,
+        "selection": "Minnesota Timberwolves",
         "sportsbook": "fanduel",
-        "status": "research_only",
-        "warning": "Market-consensus discrepancy, not independently validated positive EV."
-      },
-      {
-        "american_odds": 320,
-        "break_even_probability": 0.2381,
-        "event_id": "1e66036661055475504803371bc82ec3",
-        "market_implied_ev": 0.17083,
-        "peer_book_count": 8,
-        "peer_no_vig_probability": 0.27877,
-        "selection": "Chicago Bulls",
-        "sportsbook": "draftkings",
-        "status": "research_only",
-        "warning": "Market-consensus discrepancy, not independently validated positive EV."
-      },
-      {
-        "american_odds": 1400,
-        "break_even_probability": 0.06667,
-        "event_id": "cb8922b3ac0e004b0dbf29e5bf98509e",
-        "market_implied_ev": 0.09989,
-        "peer_book_count": 4,
-        "peer_no_vig_probability": 0.07333,
-        "selection": "Sacramento Kings",
-        "sportsbook": "fanduel",
-        "status": "research_only",
-        "warning": "Market-consensus discrepancy, not independently validated positive EV."
-      },
-      {
-        "american_odds": 1400,
-        "break_even_probability": 0.06667,
-        "event_id": "cb8922b3ac0e004b0dbf29e5bf98509e",
-        "market_implied_ev": 0.09989,
-        "peer_book_count": 4,
-        "peer_no_vig_probability": 0.07333,
-        "selection": "Sacramento Kings",
-        "sportsbook": "betrivers",
-        "status": "research_only",
-        "warning": "Market-consensus discrepancy, not independently validated positive EV."
-      },
-      {
-        "american_odds": 1400,
-        "break_even_probability": 0.06667,
-        "event_id": "cb8922b3ac0e004b0dbf29e5bf98509e",
-        "market_implied_ev": 0.09154,
-        "peer_book_count": 4,
-        "peer_no_vig_probability": 0.07277,
-        "selection": "Sacramento Kings",
-        "sportsbook": "betmgm",
         "status": "research_only",
         "warning": "Market-consensus discrepancy, not independently validated positive EV."
       }
@@ -85,7 +37,7 @@
     "note": "Feed connectivity only; no market prices stored or validated",
     "ok": true,
     "prices_verified": false,
-    "research_opportunity_count": 22
+    "research_opportunity_count": 1
   },
   "open_tickets": [
     {
