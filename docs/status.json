@@ -2,12 +2,12 @@
   "activity": "Scheduled source check: 4/4 ESPN feeds responding. No verified live sportsbook odds connected.",
   "available_bankroll": 27.6,
   "equity": 32.6,
-  "generated_at": "2026-12-23T13:57:24.083914+00:00",
+  "generated_at": "2026-12-23T23:08:21.174248+00:00",
   "health": 80,
   "losses": 3,
   "market_prices_verified": false,
   "odds_budget": {
-    "local_attempts": 42,
+    "local_attempts": 43,
     "month": "2026-12",
     "monthly_soft_cap": 350,
     "reserve_credits": 150
@@ -16,18 +16,30 @@
     "bet365_present": false,
     "bookmaker_count": 9,
     "credits_last": 1,
-    "credits_remaining": 458,
-    "credits_used": 42,
+    "credits_remaining": 457,
+    "credits_used": 43,
     "event_count": 20,
     "http_status": 200,
     "market_research": [
       {
+        "american_odds": 375,
+        "break_even_probability": 0.21053,
+        "event_id": "eb98535bebbe883e46240dc1f45a5edb",
+        "market_implied_ev": 0.08072,
+        "peer_book_count": 8,
+        "peer_no_vig_probability": 0.22752,
+        "selection": "Washington Wizards",
+        "sportsbook": "betrivers",
+        "status": "research_only",
+        "warning": "Market-consensus discrepancy, not independently validated positive EV."
+      },
+      {
         "american_odds": 440,
         "break_even_probability": 0.18519,
         "event_id": "b1e9a52f3e419403923222a22a6927ad",
-        "market_implied_ev": 0.06191,
+        "market_implied_ev": 0.07285,
         "peer_book_count": 8,
-        "peer_no_vig_probability": 0.19665,
+        "peer_no_vig_probability": 0.19868,
         "selection": "Brooklyn Nets",
         "sportsbook": "betrivers",
         "status": "research_only",
@@ -37,47 +49,35 @@
         "american_odds": 270,
         "break_even_probability": 0.27027,
         "event_id": "dfd908bad3a3bfcae9e08bf128273b18",
-        "market_implied_ev": 0.04627,
+        "market_implied_ev": 0.06249,
         "peer_book_count": 4,
-        "peer_no_vig_probability": 0.28278,
+        "peer_no_vig_probability": 0.28716,
         "selection": "Philadelphia 76ers",
         "sportsbook": "bovada",
         "status": "research_only",
         "warning": "Market-consensus discrepancy, not independently validated positive EV."
       },
       {
-        "american_odds": 300,
-        "break_even_probability": 0.25,
-        "event_id": "affeb76a197c29ca2f630ff87615cc1b",
-        "market_implied_ev": 0.02149,
+        "american_odds": 346,
+        "break_even_probability": 0.22422,
+        "event_id": "eb98535bebbe883e46240dc1f45a5edb",
+        "market_implied_ev": 0.01474,
         "peer_book_count": 8,
-        "peer_no_vig_probability": 0.25537,
-        "selection": "Chicago Bulls",
-        "sportsbook": "betrivers",
+        "peer_no_vig_probability": 0.22752,
+        "selection": "Washington Wizards",
+        "sportsbook": "draftkings",
         "status": "research_only",
         "warning": "Market-consensus discrepancy, not independently validated positive EV."
       },
       {
-        "american_odds": 230,
-        "break_even_probability": 0.30303,
-        "event_id": "f1da6293477b9faa2c3a31ffa5fbf3f4",
-        "market_implied_ev": 0.02092,
+        "american_odds": -340,
+        "break_even_probability": 0.77273,
+        "event_id": "eb98535bebbe883e46240dc1f45a5edb",
+        "market_implied_ev": 0.0061,
         "peer_book_count": 8,
-        "peer_no_vig_probability": 0.30937,
-        "selection": "Utah Jazz",
-        "sportsbook": "betrivers",
-        "status": "research_only",
-        "warning": "Market-consensus discrepancy, not independently validated positive EV."
-      },
-      {
-        "american_odds": 205,
-        "break_even_probability": 0.32787,
-        "event_id": "d60e7fc0690e4dff121a086395e24de4",
-        "market_implied_ev": 0.01254,
-        "peer_book_count": 4,
-        "peer_no_vig_probability": 0.33198,
-        "selection": "Miami Heat",
-        "sportsbook": "bovada",
+        "peer_no_vig_probability": 0.77744,
+        "selection": "Cleveland Cavaliers",
+        "sportsbook": "mybookieag",
         "status": "research_only",
         "warning": "Market-consensus discrepancy, not independently validated positive EV."
       }
@@ -85,7 +85,7 @@
     "note": "Feed connectivity only; no market prices stored or validated",
     "ok": true,
     "prices_verified": false,
-    "research_opportunity_count": 7
+    "research_opportunity_count": 9
   },
   "open_tickets": [
     {
@@ -107,7 +107,7 @@
       "ok": true
     },
     "nba": {
-      "event_count": 3,
+      "event_count": 15,
       "http_status": 200,
       "ok": true
     },
