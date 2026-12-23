@@ -2,12 +2,12 @@
   "activity": "Scheduled source check: 4/4 ESPN feeds responding. No verified live sportsbook odds connected.",
   "available_bankroll": 27.6,
   "equity": 32.6,
-  "generated_at": "2026-12-22T23:14:13.370553+00:00",
+  "generated_at": "2026-12-23T06:10:18.268450+00:00",
   "health": 80,
   "losses": 3,
   "market_prices_verified": false,
   "odds_budget": {
-    "local_attempts": 40,
+    "local_attempts": 41,
     "month": "2026-12",
     "monthly_soft_cap": 350,
     "reserve_credits": 150
@@ -16,9 +16,9 @@
     "bet365_present": false,
     "bookmaker_count": 9,
     "credits_last": 1,
-    "credits_remaining": 460,
-    "credits_used": 40,
-    "event_count": 14,
+    "credits_remaining": 459,
+    "credits_used": 41,
+    "event_count": 21,
     "http_status": 200,
     "market_research": [
       {
@@ -34,26 +34,26 @@
         "warning": "Market-consensus discrepancy, not independently validated positive EV."
       },
       {
-        "american_odds": 143,
-        "break_even_probability": 0.41152,
-        "event_id": "2b7218aa25cf98318a40e6f2469a5c5d",
-        "market_implied_ev": 0.0113,
-        "peer_book_count": 4,
-        "peer_no_vig_probability": 0.41617,
-        "selection": "Oklahoma City Thunder",
+        "american_odds": 270,
+        "break_even_probability": 0.27027,
+        "event_id": "f1da6293477b9faa2c3a31ffa5fbf3f4",
+        "market_implied_ev": 0.03041,
+        "peer_book_count": 8,
+        "peer_no_vig_probability": 0.27849,
+        "selection": "Utah Jazz",
         "sportsbook": "betrivers",
         "status": "research_only",
         "warning": "Market-consensus discrepancy, not independently validated positive EV."
       },
       {
-        "american_odds": 107,
-        "break_even_probability": 0.48309,
-        "event_id": "e7cb4b3b5396a6dc9d3a7a3507fde0c9",
-        "market_implied_ev": 0.00626,
+        "american_odds": 340,
+        "break_even_probability": 0.22727,
+        "event_id": "69f628aec5d6e8c8d01f3ed078188c6e",
+        "market_implied_ev": 0.01296,
         "peer_book_count": 8,
-        "peer_no_vig_probability": 0.48612,
-        "selection": "Detroit Pistons",
-        "sportsbook": "betrivers",
+        "peer_no_vig_probability": 0.23022,
+        "selection": "Portland Trail Blazers",
+        "sportsbook": "fanduel",
         "status": "research_only",
         "warning": "Market-consensus discrepancy, not independently validated positive EV."
       },
@@ -61,23 +61,23 @@
         "american_odds": 205,
         "break_even_probability": 0.32787,
         "event_id": "d60e7fc0690e4dff121a086395e24de4",
-        "market_implied_ev": 0.00574,
+        "market_implied_ev": 0.01254,
         "peer_book_count": 4,
-        "peer_no_vig_probability": 0.32975,
+        "peer_no_vig_probability": 0.33198,
         "selection": "Miami Heat",
         "sportsbook": "bovada",
         "status": "research_only",
         "warning": "Market-consensus discrepancy, not independently validated positive EV."
       },
       {
-        "american_odds": -108,
-        "break_even_probability": 0.51923,
-        "event_id": "d21907eacb8c50d2d52ce084bc76c9e6",
-        "market_implied_ev": 0.0013,
-        "peer_book_count": 8,
-        "peer_no_vig_probability": 0.51991,
+        "american_odds": 235,
+        "break_even_probability": 0.29851,
+        "event_id": "f566c9b3cf70295263ff224411c34bfb",
+        "market_implied_ev": 0.01024,
+        "peer_book_count": 7,
+        "peer_no_vig_probability": 0.30157,
         "selection": "Toronto Raptors",
-        "sportsbook": "fanduel",
+        "sportsbook": "bovada",
         "status": "research_only",
         "warning": "Market-consensus discrepancy, not independently validated positive EV."
       }
@@ -85,7 +85,7 @@
     "note": "Feed connectivity only; no market prices stored or validated",
     "ok": true,
     "prices_verified": false,
-    "research_opportunity_count": 5
+    "research_opportunity_count": 8
   },
   "open_tickets": [
     {
