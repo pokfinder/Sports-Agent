@@ -2,12 +2,12 @@
   "activity": "Scheduled source check: 4/4 ESPN feeds responding. No verified live sportsbook odds connected.",
   "available_bankroll": 27.6,
   "equity": 32.6,
-  "generated_at": "2026-12-24T18:51:24.411374+00:00",
+  "generated_at": "2026-12-25T06:17:48.768844+00:00",
   "health": 80,
   "losses": 3,
   "market_prices_verified": false,
   "odds_budget": {
-    "local_attempts": 45,
+    "local_attempts": 46,
     "month": "2026-12",
     "monthly_soft_cap": 350,
     "reserve_credits": 150
@@ -16,15 +16,28 @@
     "bet365_present": false,
     "bookmaker_count": 9,
     "credits_last": 1,
-    "credits_remaining": 455,
-    "credits_used": 45,
+    "credits_remaining": 454,
+    "credits_used": 46,
     "event_count": 5,
     "http_status": 200,
-    "market_research": [],
+    "market_research": [
+      {
+        "american_odds": -186,
+        "break_even_probability": 0.65035,
+        "event_id": "2b7218aa25cf98318a40e6f2469a5c5d",
+        "market_implied_ev": 0.00118,
+        "peer_book_count": 8,
+        "peer_no_vig_probability": 0.65112,
+        "selection": "Minnesota Timberwolves",
+        "sportsbook": "betrivers",
+        "status": "research_only",
+        "warning": "Market-consensus discrepancy, not independently validated positive EV."
+      }
+    ],
     "note": "Feed connectivity only; no market prices stored or validated",
     "ok": true,
     "prices_verified": false,
-    "research_opportunity_count": 0
+    "research_opportunity_count": 1
   },
   "open_tickets": [
     {
