@@ -2,12 +2,12 @@
   "activity": "Scheduled source check: 4/4 ESPN feeds responding. No verified live sportsbook odds connected.",
   "available_bankroll": 27.6,
   "equity": 32.6,
-  "generated_at": "2026-12-25T06:17:48.768844+00:00",
+  "generated_at": "2026-12-25T18:46:22.014113+00:00",
   "health": 80,
   "losses": 3,
   "market_prices_verified": false,
   "odds_budget": {
-    "local_attempts": 46,
+    "local_attempts": 47,
     "month": "2026-12",
     "monthly_soft_cap": 350,
     "reserve_credits": 150
@@ -16,19 +16,31 @@
     "bet365_present": false,
     "bookmaker_count": 9,
     "credits_last": 1,
-    "credits_remaining": 454,
-    "credits_used": 46,
+    "credits_remaining": 453,
+    "credits_used": 47,
     "event_count": 5,
     "http_status": 200,
     "market_research": [
       {
-        "american_odds": -186,
-        "break_even_probability": 0.65035,
-        "event_id": "2b7218aa25cf98318a40e6f2469a5c5d",
-        "market_implied_ev": 0.00118,
+        "american_odds": 390,
+        "break_even_probability": 0.20408,
+        "event_id": "a6555e8b7252dfb32f1817fc8c59ad83",
+        "market_implied_ev": 0.15818,
+        "peer_book_count": 5,
+        "peer_no_vig_probability": 0.23636,
+        "selection": "New York Knicks",
+        "sportsbook": "fanduel",
+        "status": "research_only",
+        "warning": "Market-consensus discrepancy, not independently validated positive EV."
+      },
+      {
+        "american_odds": 215,
+        "break_even_probability": 0.31746,
+        "event_id": "d60e7fc0690e4dff121a086395e24de4",
+        "market_implied_ev": 0.04707,
         "peer_book_count": 8,
-        "peer_no_vig_probability": 0.65112,
-        "selection": "Minnesota Timberwolves",
+        "peer_no_vig_probability": 0.3324,
+        "selection": "Miami Heat",
         "sportsbook": "betrivers",
         "status": "research_only",
         "warning": "Market-consensus discrepancy, not independently validated positive EV."
@@ -37,7 +49,7 @@
     "note": "Feed connectivity only; no market prices stored or validated",
     "ok": true,
     "prices_verified": false,
-    "research_opportunity_count": 1
+    "research_opportunity_count": 2
   },
   "open_tickets": [
     {
