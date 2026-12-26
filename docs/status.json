@@ -2,12 +2,12 @@
   "activity": "Scheduled source check: 4/4 ESPN feeds responding. No verified live sportsbook odds connected.",
   "available_bankroll": 27.6,
   "equity": 32.6,
-  "generated_at": "2026-12-26T13:19:45.725501+00:00",
+  "generated_at": "2026-12-26T21:57:55.007362+00:00",
   "health": 80,
   "losses": 3,
   "market_prices_verified": false,
   "odds_budget": {
-    "local_attempts": 49,
+    "local_attempts": 50,
     "month": "2026-12",
     "monthly_soft_cap": 350,
     "reserve_credits": 150
@@ -16,20 +16,32 @@
     "bet365_present": false,
     "bookmaker_count": 9,
     "credits_last": 1,
-    "credits_remaining": 451,
-    "credits_used": 49,
+    "credits_remaining": 450,
+    "credits_used": 50,
     "event_count": 8,
     "http_status": 200,
     "market_research": [
       {
-        "american_odds": 120,
-        "break_even_probability": 0.45455,
-        "event_id": "d9c0710852c86a326f1fc450fb4c25cd",
-        "market_implied_ev": 0.00515,
-        "peer_book_count": 8,
-        "peer_no_vig_probability": 0.45688,
-        "selection": "New Orleans Pelicans",
-        "sportsbook": "bovada",
+        "american_odds": -192,
+        "break_even_probability": 0.65753,
+        "event_id": "9309de3312832381732f0c61d63dbf50",
+        "market_implied_ev": 0.04557,
+        "peer_book_count": 5,
+        "peer_no_vig_probability": 0.6875,
+        "selection": "Atlanta Hawks",
+        "sportsbook": "fanduel",
+        "status": "research_only",
+        "warning": "Market-consensus discrepancy, not independently validated positive EV."
+      },
+      {
+        "american_odds": 220,
+        "break_even_probability": 0.3125,
+        "event_id": "9309de3312832381732f0c61d63dbf50",
+        "market_implied_ev": 0.0069,
+        "peer_book_count": 5,
+        "peer_no_vig_probability": 0.31466,
+        "selection": "Charlotte Hornets",
+        "sportsbook": "mybookieag",
         "status": "research_only",
         "warning": "Market-consensus discrepancy, not independently validated positive EV."
       }
@@ -37,7 +49,7 @@
     "note": "Feed connectivity only; no market prices stored or validated",
     "ok": true,
     "prices_verified": false,
-    "research_opportunity_count": 1
+    "research_opportunity_count": 2
   },
   "open_tickets": [
     {
@@ -59,7 +71,7 @@
       "ok": true
     },
     "nba": {
-      "event_count": 5,
+      "event_count": 8,
       "http_status": 200,
       "ok": true
     },
