@@ -2,12 +2,12 @@
   "activity": "Scheduled source check: 4/4 ESPN feeds responding. No verified live sportsbook odds connected.",
   "available_bankroll": 27.6,
   "equity": 32.6,
-  "generated_at": "2026-12-27T13:29:55.460289+00:00",
+  "generated_at": "2026-12-27T22:24:16.452652+00:00",
   "health": 80,
   "losses": 3,
   "market_prices_verified": false,
   "odds_budget": {
-    "local_attempts": 52,
+    "local_attempts": 53,
     "month": "2026-12",
     "monthly_soft_cap": 350,
     "reserve_credits": 150
@@ -16,67 +16,67 @@
     "bet365_present": false,
     "bookmaker_count": 9,
     "credits_last": 1,
-    "credits_remaining": 448,
-    "credits_used": 52,
+    "credits_remaining": 447,
+    "credits_used": 53,
     "event_count": 12,
     "http_status": 200,
     "market_research": [
       {
-        "american_odds": 950,
-        "break_even_probability": 0.09524,
+        "american_odds": 175,
+        "break_even_probability": 0.36364,
         "event_id": "1d08c42d1c7e9e05aa7999caa59e843d",
-        "market_implied_ev": 0.23271,
-        "peer_book_count": 8,
-        "peer_no_vig_probability": 0.1174,
+        "market_implied_ev": 0.25077,
+        "peer_book_count": 5,
+        "peer_no_vig_probability": 0.45483,
         "selection": "Oklahoma City Thunder",
-        "sportsbook": "betmgm",
+        "sportsbook": "mybookieag",
         "status": "research_only",
         "warning": "Market-consensus discrepancy, not independently validated positive EV."
       },
       {
-        "american_odds": 850,
-        "break_even_probability": 0.10526,
-        "event_id": "1d08c42d1c7e9e05aa7999caa59e843d",
-        "market_implied_ev": 0.11531,
+        "american_odds": 460,
+        "break_even_probability": 0.17857,
+        "event_id": "169054107e05e46cd457492d878e90fe",
+        "market_implied_ev": 0.08514,
         "peer_book_count": 8,
-        "peer_no_vig_probability": 0.1174,
-        "selection": "Oklahoma City Thunder",
-        "sportsbook": "betrivers",
+        "peer_no_vig_probability": 0.19377,
+        "selection": "Indiana Pacers",
+        "sportsbook": "fanduel",
         "status": "research_only",
         "warning": "Market-consensus discrepancy, not independently validated positive EV."
       },
       {
         "american_odds": 450,
         "break_even_probability": 0.18182,
-        "event_id": "c5c7e995033853dc33d3f59eec77f0d5",
-        "market_implied_ev": 0.08576,
+        "event_id": "169054107e05e46cd457492d878e90fe",
+        "market_implied_ev": 0.06576,
         "peer_book_count": 8,
-        "peer_no_vig_probability": 0.19741,
-        "selection": "Washington Wizards",
+        "peer_no_vig_probability": 0.19377,
+        "selection": "Indiana Pacers",
         "sportsbook": "betrivers",
         "status": "research_only",
         "warning": "Market-consensus discrepancy, not independently validated positive EV."
       },
       {
-        "american_odds": 310,
-        "break_even_probability": 0.2439,
-        "event_id": "905903cb978f25e3d19378be9f4d166a",
-        "market_implied_ev": 0.03803,
-        "peer_book_count": 8,
-        "peer_no_vig_probability": 0.25318,
-        "selection": "Los Angeles Clippers",
-        "sportsbook": "betrivers",
-        "status": "research_only",
-        "warning": "Market-consensus discrepancy, not independently validated positive EV."
-      },
-      {
-        "american_odds": 330,
-        "break_even_probability": 0.23256,
+        "american_odds": 360,
+        "break_even_probability": 0.21739,
         "event_id": "6096ed1bf26268622d4bc6f3da0f0c7d",
-        "market_implied_ev": 0.01659,
+        "market_implied_ev": 0.05511,
         "peer_book_count": 8,
-        "peer_no_vig_probability": 0.23642,
+        "peer_no_vig_probability": 0.22937,
         "selection": "Charlotte Hornets",
+        "sportsbook": "betrivers",
+        "status": "research_only",
+        "warning": "Market-consensus discrepancy, not independently validated positive EV."
+      },
+      {
+        "american_odds": 375,
+        "break_even_probability": 0.21053,
+        "event_id": "0bc6f06ce733090aebc162502efa0d7d",
+        "market_implied_ev": 0.04966,
+        "peer_book_count": 8,
+        "peer_no_vig_probability": 0.22098,
+        "selection": "Brooklyn Nets",
         "sportsbook": "betrivers",
         "status": "research_only",
         "warning": "Market-consensus discrepancy, not independently validated positive EV."
@@ -85,7 +85,7 @@
     "note": "Feed connectivity only; no market prices stored or validated",
     "ok": true,
     "prices_verified": false,
-    "research_opportunity_count": 8
+    "research_opportunity_count": 9
   },
   "open_tickets": [
     {
@@ -107,7 +107,7 @@
       "ok": true
     },
     "nba": {
-      "event_count": 8,
+      "event_count": 12,
       "http_status": 200,
       "ok": true
     },
@@ -117,7 +117,7 @@
       "ok": true
     },
     "nhl": {
-      "event_count": 11,
+      "event_count": 7,
       "http_status": 200,
       "ok": true
     }
