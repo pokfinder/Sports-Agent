@@ -2,12 +2,12 @@
   "activity": "Scheduled source check: 4/4 ESPN feeds responding. No verified live sportsbook odds connected.",
   "available_bankroll": 27.6,
   "equity": 32.6,
-  "generated_at": "2026-12-28T06:50:28.602398+00:00",
+  "generated_at": "2026-12-28T22:36:19.773242+00:00",
   "health": 80,
   "losses": 3,
   "market_prices_verified": false,
   "odds_budget": {
-    "local_attempts": 54,
+    "local_attempts": 55,
     "month": "2026-12",
     "monthly_soft_cap": 350,
     "reserve_credits": 150
@@ -16,44 +16,32 @@
     "bet365_present": false,
     "bookmaker_count": 9,
     "credits_last": 1,
-    "credits_remaining": 446,
-    "credits_used": 54,
-    "event_count": 4,
+    "credits_remaining": 445,
+    "credits_used": 55,
+    "event_count": 5,
     "http_status": 200,
     "market_research": [
-      {
-        "american_odds": 355,
-        "break_even_probability": 0.21978,
-        "event_id": "c8af0d9a043ca46ba977a5446546b950",
-        "market_implied_ev": 0.04841,
-        "peer_book_count": 8,
-        "peer_no_vig_probability": 0.23042,
-        "selection": "Cleveland Cavaliers",
-        "sportsbook": "bovada",
-        "status": "research_only",
-        "warning": "Market-consensus discrepancy, not independently validated positive EV."
-      },
       {
         "american_odds": 340,
         "break_even_probability": 0.22727,
         "event_id": "c8af0d9a043ca46ba977a5446546b950",
-        "market_implied_ev": 0.01385,
+        "market_implied_ev": 0.02621,
         "peer_book_count": 8,
-        "peer_no_vig_probability": 0.23042,
+        "peer_no_vig_probability": 0.23323,
         "selection": "Cleveland Cavaliers",
         "sportsbook": "betrivers",
         "status": "research_only",
         "warning": "Market-consensus discrepancy, not independently validated positive EV."
       },
       {
-        "american_odds": 170,
-        "break_even_probability": 0.37037,
-        "event_id": "ceaad85f17bd8cb38c3d891b53f18dc7",
-        "market_implied_ev": 0.00094,
+        "american_odds": 205,
+        "break_even_probability": 0.32787,
+        "event_id": "0089ab0a60332be8537d525b8b1f2d65",
+        "market_implied_ev": 0.00721,
         "peer_book_count": 8,
-        "peer_no_vig_probability": 0.37072,
-        "selection": "New Orleans Pelicans",
-        "sportsbook": "betrivers",
+        "peer_no_vig_probability": 0.33023,
+        "selection": "Minnesota Timberwolves",
+        "sportsbook": "fanduel",
         "status": "research_only",
         "warning": "Market-consensus discrepancy, not independently validated positive EV."
       }
@@ -61,7 +49,7 @@
     "note": "Feed connectivity only; no market prices stored or validated",
     "ok": true,
     "prices_verified": false,
-    "research_opportunity_count": 3
+    "research_opportunity_count": 2
   },
   "open_tickets": [
     {
@@ -83,7 +71,7 @@
       "ok": true
     },
     "nba": {
-      "event_count": 12,
+      "event_count": 4,
       "http_status": 200,
       "ok": true
     },
