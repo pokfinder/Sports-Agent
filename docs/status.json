@@ -2,12 +2,12 @@
   "activity": "Scheduled source check: 4/4 ESPN feeds responding. No verified live sportsbook odds connected.",
   "available_bankroll": 27.6,
   "equity": 32.6,
-  "generated_at": "2026-12-29T07:18:12.863657+00:00",
+  "generated_at": "2026-12-29T20:04:42.344881+00:00",
   "health": 80,
   "losses": 3,
   "market_prices_verified": false,
   "odds_budget": {
-    "local_attempts": 56,
+    "local_attempts": 57,
     "month": "2026-12",
     "monthly_soft_cap": 350,
     "reserve_credits": 150
@@ -16,44 +16,68 @@
     "bet365_present": false,
     "bookmaker_count": 9,
     "credits_last": 1,
-    "credits_remaining": 444,
-    "credits_used": 56,
+    "credits_remaining": 443,
+    "credits_used": 57,
     "event_count": 9,
     "http_status": 200,
     "market_research": [
       {
-        "american_odds": 460,
-        "break_even_probability": 0.17857,
+        "american_odds": 490,
+        "break_even_probability": 0.16949,
         "event_id": "0e023bf1f7ff2a61820cef4bd15c82ba",
-        "market_implied_ev": 0.01231,
-        "peer_book_count": 7,
-        "peer_no_vig_probability": 0.18077,
-        "selection": "Milwaukee Bucks",
-        "sportsbook": "bovada",
-        "status": "research_only",
-        "warning": "Market-consensus discrepancy, not independently validated positive EV."
-      },
-      {
-        "american_odds": 165,
-        "break_even_probability": 0.37736,
-        "event_id": "0fbfb5212bfa372cab98c23f8177d015",
-        "market_implied_ev": 0.00538,
-        "peer_book_count": 7,
-        "peer_no_vig_probability": 0.37939,
-        "selection": "Memphis Grizzlies",
-        "sportsbook": "bovada",
-        "status": "research_only",
-        "warning": "Market-consensus discrepancy, not independently validated positive EV."
-      },
-      {
-        "american_odds": 280,
-        "break_even_probability": 0.26316,
-        "event_id": "c8bd3a929fd86a39fe412323fdc811af",
-        "market_implied_ev": 0.00112,
+        "market_implied_ev": 0.0402,
         "peer_book_count": 8,
-        "peer_no_vig_probability": 0.26345,
-        "selection": "Sacramento Kings",
-        "sportsbook": "bovada",
+        "peer_no_vig_probability": 0.17631,
+        "selection": "Milwaukee Bucks",
+        "sportsbook": "fanduel",
+        "status": "research_only",
+        "warning": "Market-consensus discrepancy, not independently validated positive EV."
+      },
+      {
+        "american_odds": 162,
+        "break_even_probability": 0.38168,
+        "event_id": "0fbfb5212bfa372cab98c23f8177d015",
+        "market_implied_ev": 0.02917,
+        "peer_book_count": 8,
+        "peer_no_vig_probability": 0.39281,
+        "selection": "Memphis Grizzlies",
+        "sportsbook": "fanduel",
+        "status": "research_only",
+        "warning": "Market-consensus discrepancy, not independently validated positive EV."
+      },
+      {
+        "american_odds": 475,
+        "break_even_probability": 0.17391,
+        "event_id": "0e023bf1f7ff2a61820cef4bd15c82ba",
+        "market_implied_ev": 0.01376,
+        "peer_book_count": 8,
+        "peer_no_vig_probability": 0.17631,
+        "selection": "Milwaukee Bucks",
+        "sportsbook": "betrivers",
+        "status": "research_only",
+        "warning": "Market-consensus discrepancy, not independently validated positive EV."
+      },
+      {
+        "american_odds": 475,
+        "break_even_probability": 0.17391,
+        "event_id": "0e023bf1f7ff2a61820cef4bd15c82ba",
+        "market_implied_ev": 0.01376,
+        "peer_book_count": 8,
+        "peer_no_vig_probability": 0.17631,
+        "selection": "Milwaukee Bucks",
+        "sportsbook": "betmgm",
+        "status": "research_only",
+        "warning": "Market-consensus discrepancy, not independently validated positive EV."
+      },
+      {
+        "american_odds": 321,
+        "break_even_probability": 0.23753,
+        "event_id": "0282962cfa784857a9b7ca32edb5a172",
+        "market_implied_ev": 0.00671,
+        "peer_book_count": 8,
+        "peer_no_vig_probability": 0.23912,
+        "selection": "Los Angeles Clippers",
+        "sportsbook": "lowvig",
         "status": "research_only",
         "warning": "Market-consensus discrepancy, not independently validated positive EV."
       }
@@ -61,7 +85,7 @@
     "note": "Feed connectivity only; no market prices stored or validated",
     "ok": true,
     "prices_verified": false,
-    "research_opportunity_count": 3
+    "research_opportunity_count": 6
   },
   "open_tickets": [
     {
@@ -83,7 +107,7 @@
       "ok": true
     },
     "nba": {
-      "event_count": 4,
+      "event_count": 9,
       "http_status": 200,
       "ok": true
     },
@@ -93,7 +117,7 @@
       "ok": true
     },
     "nhl": {
-      "event_count": 7,
+      "event_count": 11,
       "http_status": 200,
       "ok": true
     }
