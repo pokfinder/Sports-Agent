@@ -2,12 +2,12 @@
   "activity": "Scheduled source check: 4/4 ESPN feeds responding. No verified live sportsbook odds connected.",
   "available_bankroll": 27.6,
   "equity": 32.6,
-  "generated_at": "2026-12-30T06:42:02.631325+00:00",
+  "generated_at": "2026-12-30T23:44:32.589850+00:00",
   "health": 80,
   "losses": 3,
   "market_prices_verified": false,
   "odds_budget": {
-    "local_attempts": 58,
+    "local_attempts": 59,
     "month": "2026-12",
     "monthly_soft_cap": 350,
     "reserve_credits": 150
@@ -16,55 +16,67 @@
     "bet365_present": false,
     "bookmaker_count": 9,
     "credits_last": 1,
-    "credits_remaining": 442,
-    "credits_used": 58,
+    "credits_remaining": 441,
+    "credits_used": 59,
     "event_count": 6,
     "http_status": 200,
     "market_research": [
       {
-        "american_odds": 500,
-        "break_even_probability": 0.16667,
-        "event_id": "79a6bc9f88e9fe5c3bd2da5b741ff0b6",
-        "market_implied_ev": 0.10555,
+        "american_odds": 375,
+        "break_even_probability": 0.21053,
+        "event_id": "9a72878e17a23550f37b45ef493181a6",
+        "market_implied_ev": 0.05907,
         "peer_book_count": 8,
-        "peer_no_vig_probability": 0.18426,
-        "selection": "Chicago Bulls",
-        "sportsbook": "bovada",
-        "status": "research_only",
-        "warning": "Market-consensus discrepancy, not independently validated positive EV."
-      },
-      {
-        "american_odds": 275,
-        "break_even_probability": 0.26667,
-        "event_id": "4e10de9a396f152d6bb6b718c7a30d2f",
-        "market_implied_ev": 0.06729,
-        "peer_book_count": 8,
-        "peer_no_vig_probability": 0.28461,
-        "selection": "Washington Wizards",
+        "peer_no_vig_probability": 0.22296,
+        "selection": "New Orleans Pelicans",
         "sportsbook": "betrivers",
         "status": "research_only",
         "warning": "Market-consensus discrepancy, not independently validated positive EV."
       },
       {
-        "american_odds": 255,
-        "break_even_probability": 0.28169,
-        "event_id": "9391e1cfef8d16e9f36568a37301f825",
-        "market_implied_ev": 0.0117,
-        "peer_book_count": 4,
-        "peer_no_vig_probability": 0.28499,
-        "selection": "Golden State Warriors",
-        "sportsbook": "bovada",
+        "american_odds": 480,
+        "break_even_probability": 0.17241,
+        "event_id": "79a6bc9f88e9fe5c3bd2da5b741ff0b6",
+        "market_implied_ev": 0.04794,
+        "peer_book_count": 8,
+        "peer_no_vig_probability": 0.18068,
+        "selection": "Chicago Bulls",
+        "sportsbook": "fanduel",
         "status": "research_only",
         "warning": "Market-consensus discrepancy, not independently validated positive EV."
       },
       {
-        "american_odds": 310,
-        "break_even_probability": 0.2439,
-        "event_id": "9a72878e17a23550f37b45ef493181a6",
-        "market_implied_ev": 0.00338,
+        "american_odds": 200,
+        "break_even_probability": 0.33333,
+        "event_id": "3a1916abebfd93832e2e4509c09135a8",
+        "market_implied_ev": 0.04362,
         "peer_book_count": 8,
-        "peer_no_vig_probability": 0.24473,
-        "selection": "New Orleans Pelicans",
+        "peer_no_vig_probability": 0.34787,
+        "selection": "Utah Jazz",
+        "sportsbook": "betus",
+        "status": "research_only",
+        "warning": "Market-consensus discrepancy, not independently validated positive EV."
+      },
+      {
+        "american_odds": 475,
+        "break_even_probability": 0.17391,
+        "event_id": "79a6bc9f88e9fe5c3bd2da5b741ff0b6",
+        "market_implied_ev": 0.0389,
+        "peer_book_count": 8,
+        "peer_no_vig_probability": 0.18068,
+        "selection": "Chicago Bulls",
+        "sportsbook": "betmgm",
+        "status": "research_only",
+        "warning": "Market-consensus discrepancy, not independently validated positive EV."
+      },
+      {
+        "american_odds": 165,
+        "break_even_probability": 0.37736,
+        "event_id": "9391e1cfef8d16e9f36568a37301f825",
+        "market_implied_ev": 0.02994,
+        "peer_book_count": 8,
+        "peer_no_vig_probability": 0.38866,
+        "selection": "Golden State Warriors",
         "sportsbook": "betrivers",
         "status": "research_only",
         "warning": "Market-consensus discrepancy, not independently validated positive EV."
@@ -73,7 +85,7 @@
     "note": "Feed connectivity only; no market prices stored or validated",
     "ok": true,
     "prices_verified": false,
-    "research_opportunity_count": 4
+    "research_opportunity_count": 6
   },
   "open_tickets": [
     {
@@ -95,7 +107,7 @@
       "ok": true
     },
     "nba": {
-      "event_count": 9,
+      "event_count": 6,
       "http_status": 200,
       "ok": true
     },
@@ -105,7 +117,7 @@
       "ok": true
     },
     "nhl": {
-      "event_count": 11,
+      "event_count": 5,
       "http_status": 200,
       "ok": true
     }
